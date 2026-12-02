@@ -16,7 +16,7 @@ const rutaBase = window.location.pathname.includes("/Directores/")
 const contenedorHeader = document.getElementById("header");
 const titulo = contenedorHeader.dataset.titulo;
 
-fetch(rutaBase + "componentes/header.html")
+fetch(rutaBase + "Componentes/header.html")
     .then(function(respuesta) {
         return respuesta.text();
     })
@@ -167,7 +167,7 @@ fetch(rutaBase + "Directores.html")
         });
     });
 
-fetch(rutaBase + "componentes/footer.html")
+fetch(rutaBase + "Componentes/footer.html")
     .then(function(respuesta) {
         return respuesta.text();
     })
