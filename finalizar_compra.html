@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Finalizar compra</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+     <link rel="stylesheet" href="./CSS/Estilos.css">
+
+</head>
+<body>
+  <div id="header" data-titulo="Finalizar compra"></div>
+
+  <div class="bloque-checkout">
+
+    <!-- Columna 1: lo que hay en el carrito (lo llena js/finalizar.js) -->
+    <section class="resumen-carrito">
+      <h3 class = "formulario-compra">Tu carrito</h3>
+      <div id="lista-carrito"></div>
+
+      <p class="total">Total: <span id="total-carrito">$0</span></p>
+        <button class="boton-secundario" onclick="vaciarCarrito(); mostrarResumenCompra();">
+        <i class="fa-solid fa-trash"></i> Vaciar carrito
+      </button>
+    </section>
+
+    <!-- Columna 2: datos del comprador -->
+    <section class="formulario-compra">
+      <h3>Tus datos</h3>
+
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" placeholder="Ej: Julián Bergamota" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="jbergamota@mail.com" required>
+
+      <button class="botón" onclick="finalizarCompra()">
+        <i class="fa-solid fa-check"></i> Pagar
+      </button>
+    </section>
+
+  </div>
+ </main>
+
+    
+    <div id="footer"></div>
+    
+    <script src="./js/componentes.js"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/carrito.js"></script>
+    <script src="./js/finalizar_compra.js"></script>
+</body>
+</html>
